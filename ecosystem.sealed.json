@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-construction-digital-twin",
+  "iv": "Izdy7p6_U1OO0ByI",
+  "authTag": "Yf0Qoj7_1x1sEjh9d_GLQg",
+  "ciphertext": "CtBprDJsmYTm2FkShxByQ_96CUWfwhWgfZRZktbLnPhiQ0WFR8gW9KTmeH2ab3M1dlSO-B5mXznDb2x-c_0t7pdR4DcqpEUU1OfDg47n6YWJ7AEdcLH-GoB7dUUcC0T9J_BPLp9aciXfL42xi3aNsh8NZRFwYEgsvSjB031mfe1hLS-aemmzyVUFgmgRpST-uTFgvsF0NaG1SgvBqokHoCs9u-QORJ5qcDkz_o8T8yYpr2mSnpgKN6SYPyBxBkjSSL2dk9wH3u_QYyx7YSMsY-oWQIHbapbPm7x82ijPCDkDLHxsTZToj3kJ6KwQ0E010RsEYA2Z7Qk1wdyyQ1yoLmieSjWBoSPoHW3xqhNXRc0i8zcLjvnqKpeDfC64gmqA5q1-uvuiSXgLRjePVNFB66J3SqXyhVP0mGLYSkfG0V6GwjriTgjCmOmaivaltEQbgcmpm6LpxCIXJfDu0g9qfftg_1yeixwLYMvNhxUjEQRNm69fAUnvMDqXc6DzScNJXz8k5lh1f8-CWefv2T-3BV8bAnvoF7Pb9XeLrdGxYMeqpqqjcQX9AzzuJwblsA1YGBmJX2iOCizuR50k5nxlZhhZNsh99Tbn4g2FZ1GNPHIG9L6U1ZndJEktOLR4MlZwcvs7aWBbqcCyEaZe07tffJn4VWAK-j39jhyGrcIJ8ZQYrrLTlkkfOEF6Y0CHvhXrW1NAQnwk2W2hi_Vne5htGmWt-l9QyFvvtsBIdlS-8T_TCL5pPG3sQLRA4DcrUp1eXpZY7JwXwo5E7MN6FA",
+  "encryptedAt": "2026-12-11T05:45:42.847Z"
+}
